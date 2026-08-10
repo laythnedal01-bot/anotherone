@@ -18,7 +18,7 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 100vw;
+    width: 100%;
     height: 60px;
     padding: 0px 26px;
     border-bottom: solid rgba(201, 162, 39, 0.25) 1px;
@@ -54,8 +54,8 @@ header li a:hover{
 .section_1{
     background: radial-gradient(ellipse at 75% 20%, rgba(201,162,39,0.10), transparent 55%),
   var(--first_col);
-    width: 100vw;
-    height: calc(100vh - 60px);
+    width: 100%;
+    height: calc(100% - 60px);
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap:20px;
@@ -200,7 +200,7 @@ header li a:hover{
 /* ==================================sec_2====================================== */
 .section_2{
     background-color: #efe6d8;
-    width: 100vw;
+    width: 100%;
     padding: 60px;
 }
 .section_2 .head{
@@ -245,7 +245,7 @@ header li a:hover{
 /* ====================================sec_3==================================== */
 .section_3{
     background-color: #faf6ee;
-    width: 100vw;
+    width: 100%;
     padding: 60px;
 }
 .section_3 .head{
@@ -312,7 +312,7 @@ header li a:hover{
 /* ===================sec_4===================== */
 .section_4{
     background-color: var(--first_col);
-    width: 100vw;
+    width: 100%;
     padding: 50px;
 }
 .section_4 .head{
@@ -366,10 +366,13 @@ header li a:hover{
     .section_4{
         padding: 10px 0px;
     }
+    .section_4 .bottom .card{
+        flex-direction: column;
+    }
 }
 /* =======================sec-5==============================================*/
 .section_5{
-    width: 100vw;
+    width: 100%;
     background-color: #efe6d8;
     padding: 50px;
 }
@@ -417,18 +420,21 @@ header li a:hover{
     }
     .section_5 .bottom{
         margin: 0px;
+        gap:30px;
     }
     .section_5 .card{
         display: flex;
         flex-direction: column;
         align-items: center;
-        
+    }
+    .section_5 .bottom .f_card div{
+        gap:10px;
     }
 }
 /* ========================================now the footer====================== */
 footer {
     background-color: var(--first_col);
-    width: 100vw;
+    width: 100%;
     padding: 40px;
     display: flex;
     flex-direction: column;
